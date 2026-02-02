@@ -1,0 +1,37 @@
+# Project Dependencies
+# Install with: pip install -r requirements.txt
+
+# Data Processing
+pandas>=1.3.0
+numpy>=1.20.0
+
+# Machine Learning & Deep Learning
+scikit-learn>=0.24.0
+tensorflow>=2.10.0
+keras>=2.10.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# API & Web
+requests>=2.26.0
+
+# Optional: Development Tools
+jupyter>=1.0.0
+ipython>=7.0.0
+
+# Optional: Performance & Monitoring
+tqdm>=4.60.0  # Progress bars
+
+# Optional: Data Validation
+pydantic>=1.8.0
+
+# Optional: Configuration Management
+python-dotenv>=0.19.0
+
+# Notes:
+# - TensorFlow 2.10+ includes Keras
+# - For GPU support, install tensorflow-gpu instead of tensorflow
+# - For development, add: pytest, black, flake8, mypy
